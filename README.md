@@ -26,6 +26,8 @@ Aplikasi kasir dan pemesanan makanan untuk pujasera. Masih dikembangkan bersama 
 - Perbaikan alur setelah pembayaran Midtrans
 - Perbaikan tampilan HP dan aksesibilitas
 
+**[Lihat fitur, arsitektur, dan screenshot](https://github.com/Pandu28r/kas-plus-showcase)**
+
 `Laravel` `React` `Inertia` `Midtrans`
 
 ### OneTix
